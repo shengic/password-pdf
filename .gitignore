@@ -1,0 +1,4 @@
+pdf/
+unencrypted/
+__pycache__/
+*.pyc
